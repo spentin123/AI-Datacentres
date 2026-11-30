@@ -28,8 +28,19 @@ export function OperatorBrief({ company }: { company: Company }) {
   const { label: stratLabel, color: stratColor } = strategyLabel(
     company.aiStrategy,
   );
-  const aiRevenue =
-    company.aiRevenuePct !== undefined && company.fy2024RevenueUsdM !== undefined
+  // Prefer the latest reported quarter; fall back to FY2024 figures.
+  const lq = company.latestQuarter;
+  const revenueLabel = lq ? `REV ${lq.period}` : "FY24 REV";
+  const revenue = lq ? lq.revenueUsdM : company.fy2024RevenueUsdM;
+  const aiRevenuePct = lq
+    ? lq.revenueUsdM && lq.aiRevenueUsdM !== undefined
+      ? Math.round((lq.aiRevenueUsdM / lq.revenueUsdM) * 100)
+      : undefined
+    : company.aiRevenuePct;
+  const aiRevenueLabel = lq ? `AI REV ${lq.period}` : "AI REV (EST)";
+  const aiRevenue = lq
+    ? lq.aiRevenueUsdM
+    : company.aiRevenuePct !== undefined && company.fy2024RevenueUsdM !== undefined
       ? (company.fy2024RevenueUsdM * company.aiRevenuePct) / 100
       : undefined;
 
@@ -58,25 +69,18 @@ export function OperatorBrief({ company }: { company: Company }) {
 
       <div className="grid grid-cols-3 gap-3">
         <BriefStat label="MKT CAP" value={formatUsd(company.marketCapUsdM)} />
-        <BriefStat
-          label="FY24 REV"
-          value={formatUsd(company.fy2024RevenueUsdM)}
-        />
+        <BriefStat label={revenueLabel} value={formatUsd(revenue)} />
         <BriefStat
           label="AI % REV"
-          value={
-            company.aiRevenuePct !== undefined
-              ? `${company.aiRevenuePct}%`
-              : "—"
-          }
-          accent={(company.aiRevenuePct ?? 0) >= 20 ? "cyan" : "fg"}
+          value={aiRevenuePct !== undefined ? `${aiRevenuePct}%` : "—"}
+          accent={(aiRevenuePct ?? 0) >= 20 ? "cyan" : "fg"}
         />
       </div>
 
       {(aiRevenue !== undefined || company.hashrateEH !== undefined) && (
         <div className="grid grid-cols-2 gap-3 pt-2 border-t border-[var(--border-soft)]">
           <BriefStat
-            label="AI REV (EST)"
+            label={aiRevenueLabel}
             value={formatUsd(aiRevenue)}
             accent="cyan"
           />

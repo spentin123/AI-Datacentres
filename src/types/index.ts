@@ -74,6 +74,12 @@ export interface Company {
   fy2024RevenueUsdM?: number;
   aiRevenuePct?: number;
   hashrateEH?: number;
+  /** Most recent reported quarter; preferred over FY2024 figures when present. */
+  latestQuarter?: {
+    period: string;
+    revenueUsdM?: number;
+    aiRevenueUsdM?: number;
+  };
   description?: string;
   ir_url: string;
 }

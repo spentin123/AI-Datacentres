@@ -85,6 +85,13 @@ export const companySchema = z.object({
   fy2024RevenueUsdM: z.number().optional(),
   aiRevenuePct: z.number().min(0).max(100).optional(),
   hashrateEH: z.number().min(0).optional(),
+  latestQuarter: z
+    .object({
+      period: z.string().min(1),
+      revenueUsdM: z.number().min(0).optional(),
+      aiRevenueUsdM: z.number().min(0).optional(),
+    })
+    .optional(),
   description: z.string().optional(),
   ir_url: z.string().url(),
 });
