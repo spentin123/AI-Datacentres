@@ -10,7 +10,7 @@ import {
   totalCurrentMW,
   totalPlannedMW,
 } from "@/lib/derive";
-import { formatMW, formatPct, formatCount } from "@/lib/format";
+import { formatMW, formatPct, formatCount, formatAsOf } from "@/lib/format";
 
 export function StatsTicker({ dataset }: { dataset: Dataset }) {
   const { activeTickers, statusFilters, selectedCountry } = useAppStore();
@@ -41,7 +41,7 @@ export function StatsTicker({ dataset }: { dataset: Dataset }) {
             ? `POWER GRID // ${selectedCountry.toUpperCase()}`
             : "POWER GRID // AI INFRASTRUCTURE MONITOR"
         }
-        meta={`SYNC ${dataset.lastUpdated.slice(0, 10)}`}
+        meta={`DATA AS OF ${formatAsOf(dataset.lastUpdated)}`}
         padding="md"
         accent="cyan"
       >

@@ -170,7 +170,7 @@ export function SiteDetailPanel({ sites, companies }: Props) {
               {/* AI / BTC split bar */}
               <div>
                 <div className="flex justify-between hud-label mb-1.5">
-                  <span>WORKLOAD SPLIT</span>
+                  <span>{site.targetWorkload ? "WORKLOAD TODAY" : "WORKLOAD SPLIT"}</span>
                   <span style={{ color: "var(--fg-mute)" }}>
                     AI {formatPct(site.workload.aiHpcPct)} · BTC{" "}
                     {formatPct(site.workload.btcMiningPct)}
@@ -200,6 +200,33 @@ export function SiteDetailPanel({ sites, companies }: Props) {
                     }}
                   />
                 </div>
+                {site.targetWorkload && (
+                  <>
+                    <div className="flex justify-between hud-label mt-2.5 mb-1.5">
+                      <span>CONTRACTED (END STATE)</span>
+                      <span style={{ color: "var(--fg-mute)" }}>
+                        AI {formatPct(site.targetWorkload.aiHpcPct)} · BTC{" "}
+                        {formatPct(site.targetWorkload.btcMiningPct)}
+                      </span>
+                    </div>
+                    <div className="relative h-2 w-full bg-[var(--bg-1)] border border-dashed border-[var(--border-soft)] overflow-hidden flex opacity-70">
+                      <div
+                        style={{
+                          width: `${site.targetWorkload.aiHpcPct}%`,
+                          background:
+                            "repeating-linear-gradient(135deg, #22d3ee 0 4px, rgba(34,211,238,0.35) 4px 8px)",
+                        }}
+                      />
+                      <div
+                        style={{
+                          width: `${site.targetWorkload.btcMiningPct}%`,
+                          background:
+                            "repeating-linear-gradient(135deg, #f59e0b 0 4px, rgba(245,158,11,0.35) 4px 8px)",
+                        }}
+                      />
+                    </div>
+                  </>
+                )}
               </div>
 
               {/* Power + commissioned */}

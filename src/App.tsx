@@ -20,6 +20,7 @@ import { BootSequence } from "@/components/intro/BootSequence";
 import { CommandPalette } from "@/components/primitives/CommandPalette";
 import { useAppStore } from "@/state/useAppStore";
 import { useUrlStateSync } from "@/lib/urlState";
+import { formatAsOf } from "@/lib/format";
 
 export default function App() {
   const dataset = getDataset();
@@ -103,14 +104,13 @@ export default function App() {
               <CinemaTour dataset={dataset} />
               <TimeScrub />
             </div>
-            <div className="hud-meta flex items-center gap-1.5">
-              <span
-                className="w-1.5 h-1.5 rounded-full bg-[var(--ok)] animate-pulse-soft"
-                style={{ boxShadow: "0 0 6px var(--ok)" }}
-              />
-              <span style={{ color: "var(--ok)" }}>LIVE</span>
-              <span style={{ color: "var(--fg-dim)" }} className="ml-2">
-                SYNC {dataset.lastUpdated.slice(0, 10)}
+            <div
+              className="hud-meta flex items-center gap-1.5"
+              title="Figures are a snapshot from company filings and news up to this date, not a live feed."
+            >
+              <span style={{ color: "var(--fg-dim)" }}>DATA AS OF</span>
+              <span style={{ color: "var(--fg-0)" }}>
+                {formatAsOf(dataset.lastUpdated)}
               </span>
             </div>
           </div>

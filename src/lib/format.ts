@@ -23,6 +23,15 @@ export function formatCount(n: number): string {
   return format(",.0f")(n);
 }
 
+const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+
+/** "2026-11-30T00:00:00Z" → "30 NOV 2026". Falls back to the raw date part. */
+export function formatAsOf(iso: string): string {
+  const m = iso.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return iso.slice(0, 10);
+  return `${parseInt(m[3], 10)} ${MONTHS[parseInt(m[2], 10) - 1]} ${m[1]}`;
+}
+
 export function formatTicker(t: string): string {
   return t.toUpperCase();
 }
