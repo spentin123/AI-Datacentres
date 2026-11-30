@@ -62,7 +62,10 @@ export const dataCenterSchema = z.object({
   name: z.string().min(1),
   location: locationSchema,
   capacity: capacitySchema,
+  /** What the site does today. All "current MW" totals use this. */
   workload: workloadSchema,
+  /** Contracted end state, where signed leases will change today's mix. */
+  targetWorkload: workloadSchema.optional(),
   powerSource: powerSourceSchema,
   powerSourceDetail: z.string().optional(),
   status: siteStatusSchema,

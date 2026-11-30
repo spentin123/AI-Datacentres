@@ -51,7 +51,10 @@ export interface DataCenter {
   name: string;
   location: Location;
   capacity: Capacity;
+  /** What the site does today. All "current MW" totals use this. */
   workload: WorkloadMix;
+  /** Contracted end state, where signed leases will change today's mix. */
+  targetWorkload?: WorkloadMix;
   powerSource: PowerSource;
   powerSourceDetail?: string;
   status: SiteStatus;

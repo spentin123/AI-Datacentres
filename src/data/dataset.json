@@ -397,8 +397,8 @@
         "finalTargetMW": 438
       },
       "workload": {
-        "btcMiningPct": 20,
-        "aiHpcPct": 80
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
       },
       "powerSource": "hydro",
       "powerSourceDetail": "Niagara region, mostly zero-carbon",
@@ -408,7 +408,7 @@
         "Core42",
         "Fluidstack"
       ],
-      "notes": "102 MW of AI capacity (critical IT) earning rent; 336 MW more (CB-4, CB-5) under construction, phased from Q4 2026 to early 2027. Parts of the bitcoin mine still run while being repurposed. MW now shown as critical IT, not total power.",
+      "notes": "102 MW of AI capacity (critical IT) earning rent; 336 MW more (CB-4, CB-5) under construction, phased from Q4 2026 to early 2027. Parts of the bitcoin mine still run while being repurposed, but that mining load is not counted here. MW now shown as critical IT, not total power.",
       "sources": [
         {
           "label": "TeraWulf Q3 2026 results",
@@ -465,6 +465,10 @@
         "currentMW": 750
       },
       "workload": {
+        "btcMiningPct": 85,
+        "aiHpcPct": 15
+      },
+      "targetWorkload": {
         "btcMiningPct": 0,
         "aiHpcPct": 100
       },
@@ -474,7 +478,7 @@
       "tenants": [
         "Microsoft (GB300 cluster)"
       ],
-      "notes": "Microsoft accepted Horizon 1 (first of four 50 MW halls) in Aug 2026; Horizons 2 to 4 in late-stage construction. Rest of the site being retrofitted for air-cooled AI as IREN ends mining by 31 Dec 2026. A Microsoft network change delayed full revenue to early 2027.",
+      "notes": "Microsoft accepted Horizon 1 (first of four 50 MW halls) in Aug 2026; Horizons 2 to 4 in late-stage construction. Rest of the site being retrofitted for air-cooled AI as IREN ends mining by 31 Dec 2026. A Microsoft network change delayed full revenue to early 2027. Today's split is an estimate: Microsoft's first 50 MW hall plus earlier GPU clusters, with mining still running elsewhere on site.",
       "sources": [
         {
           "label": "IREN Q1 FY27 results",
@@ -567,6 +571,10 @@
         "currentMW": 50
       },
       "workload": {
+        "btcMiningPct": 50,
+        "aiHpcPct": 50
+      },
+      "targetWorkload": {
         "btcMiningPct": 0,
         "aiHpcPct": 100
       },
@@ -580,7 +588,7 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Runs H100 GPU cloud contracts. IREN is ending bitcoin mining by 31 Dec 2026."
+      "notes": "Runs H100 GPU cloud contracts. IREN is ending bitcoin mining by 31 Dec 2026. Today's split is an estimate."
     },
     {
       "id": "apld-ellendale",
@@ -1102,12 +1110,16 @@
         "finalTargetMW": 1000
       },
       "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "targetWorkload": {
         "btcMiningPct": 0,
         "aiHpcPct": 100
       },
       "powerSource": "grid",
       "status": "under_construction",
-      "notes": "Whole campus leased to an unnamed frontier AI lab: 910 MW (IT), 15-year triple-net land lease, ~$28B (~$54B with extensions). Phases Sep 2027, Jan 2028, Jul 2028. Mining continues until handover; split shows the contracted end state.",
+      "notes": "Whole campus leased to an unnamed frontier AI lab: 910 MW (IT), 15-year triple-net land lease, ~$28B (~$54B with extensions). Phases Sep 2027, Jan 2028, Jul 2028. Today the 400 MW is all mining.",
       "sources": [
         {
           "label": "Riot Q3 2026 results",
@@ -1141,6 +1153,10 @@
         "plannedMW": 216
       },
       "workload": {
+        "btcMiningPct": 96,
+        "aiHpcPct": 4
+      },
+      "targetWorkload": {
         "btcMiningPct": 65,
         "aiHpcPct": 35
       },
@@ -1163,7 +1179,7 @@
         "AMD",
         "Frontier AI lab (unnamed)"
       ],
-      "notes": "25 MW live for AMD since May 2026 (50 MW by May 2027, options for 150 MW more). 191 MW leased to the same frontier AI lab, due Dec 2027 and Jun 2028. Mining continues on the rest."
+      "notes": "25 MW live for AMD since May 2026 (50 MW by May 2027, options for 150 MW more). 191 MW leased to the same frontier AI lab, due Dec 2027 and Jun 2028. Mining continues on the rest. Today only ~25 MW (AMD) is AI."
     },
     {
       "id": "cifr-odessa",
@@ -1289,6 +1305,10 @@
         "plannedMW": 175
       },
       "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "targetWorkload": {
         "btcMiningPct": 0,
         "aiHpcPct": 100
       },
@@ -1678,12 +1698,16 @@
         "finalTargetMW": 100
       },
       "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "targetWorkload": {
         "btcMiningPct": 0,
         "aiHpcPct": 100
       },
       "powerSource": "hydro",
       "status": "under_construction",
-      "notes": "Air-cooled AI retrofits continuing and new liquid-cooled halls started at the 100 MW site. Current MW is the earlier reported site size.",
+      "notes": "Air-cooled AI retrofits continuing and new liquid-cooled halls started at the 100 MW site. Current MW is the earlier reported site size. Retrofits not yet complete, so counted as mining today.",
       "sources": [
         {
           "label": "IREN Q1 FY27 results",
