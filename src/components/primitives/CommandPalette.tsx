@@ -24,7 +24,11 @@ function score(query: string, hay: string): number {
   return qi === q.length ? 5 : 0;
 }
 
-export function CommandPalette({ dataset }: { dataset: Dataset }) {
+interface Props {
+  dataset: Dataset;
+}
+
+export function CommandPalette({ dataset }: Props) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [cursor, setCursor] = useState(0);
@@ -85,6 +89,7 @@ export function CommandPalette({ dataset }: { dataset: Dataset }) {
       const s = score(query, c.country);
       if (s > 0) items.push({ r: { kind: "country", ...c }, s: s + 1 });
     }
+
     items.sort((a, b) => b.s - a.s);
     return items.slice(0, 14).map((x) => x.r);
   }, [dataset, query, companiesByTicker, countries]);

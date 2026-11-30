@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-04-21T00:00:00Z",
+  "lastUpdated": "2026-11-30T00:00:00Z",
   "companies": [
     {
       "ticker": "CLSK",
@@ -9,13 +9,18 @@
       "color": "#fb923c",
       "hqCity": "Las Vegas, NV",
       "hqCountry": "USA",
-      "aiStrategy": "exploring",
-      "marketCapUsdM": 2600,
+      "aiStrategy": "hybrid",
+      "marketCapUsdM": 1340,
       "fy2024RevenueUsdM": 525,
       "aiRevenuePct": 0,
-      "hashrateEH": 50,
-      "description": "Pure-play BTC miner. Management has explicitly de-prioritised near-term AI pivot, making CLSK the roster counter-example.",
-      "ir_url": "https://investors.cleanspark.com"
+      "hashrateEH": 36,
+      "description": "Still a bitcoin miner today (36 EH/s), but signed its first AI lease in July 2026: a 20-year, ~$6.6B deal at Sandersville, GA. Texas sites at Sealy and Brazoria are being readied but have no tenant yet.",
+      "ir_url": "https://investors.cleanspark.com",
+      "latestQuarter": {
+        "period": "Q4 FY26",
+        "revenueUsdM": 121,
+        "aiRevenueUsdM": 0
+      }
     },
     {
       "ticker": "HUT",
@@ -25,12 +30,15 @@
       "hqCity": "Miami, FL",
       "hqCountry": "USA",
       "aiStrategy": "hybrid",
-      "marketCapUsdM": 2100,
+      "marketCapUsdM": 6290,
       "fy2024RevenueUsdM": 171,
       "aiRevenuePct": 8,
-      "hashrateEH": 10,
-      "description": "Post-USBTC merger hybrid. Announced Vega / Highbank 205MW AI-only campus; legacy BTC fleet across Alberta and TX/PA.",
-      "ir_url": "https://hut8.com/investors"
+      "description": "Mining now sits in its majority-owned American Bitcoin. Hut 8 itself is building two large AI campuses: River Bend, LA (245 MW for Fluidstack/Anthropic, Google-backed) and Beacon Point, TX (704 MW for an investment-grade tenant).",
+      "ir_url": "https://hut8.com/investors",
+      "latestQuarter": {
+        "period": "Q3 26",
+        "revenueUsdM": 71.1
+      }
     },
     {
       "ticker": "BTDR",
@@ -40,12 +48,17 @@
       "hqCity": "Singapore",
       "hqCountry": "Singapore",
       "aiStrategy": "hybrid",
-      "marketCapUsdM": 2700,
+      "marketCapUsdM": 850,
       "fy2024RevenueUsdM": 502,
       "aiRevenuePct": 12,
-      "hashrateEH": 12,
-      "description": "Cloud-hash + proprietary SEALMINER ASIC + Nordic hydro. HPC/cloud segment the fastest-growing line; SEALMINER A3 differentiator.",
-      "ir_url": "https://ir.bitdeer.com"
+      "hashrateEH": 86.4,
+      "description": "Still mining-led (86 EH/s, own SEALMINER chips) but AI cloud is growing: ~$2.9B AI backlog, Tydal (Norway) leased for AI, and several Malaysian AI halls under way.",
+      "ir_url": "https://ir.bitdeer.com",
+      "latestQuarter": {
+        "period": "Q3 26",
+        "revenueUsdM": 320.7,
+        "aiRevenueUsdM": 20.4
+      }
     },
     {
       "ticker": "HIVE",
@@ -55,27 +68,36 @@
       "hqCity": "Vancouver, BC",
       "hqCountry": "Canada",
       "aiStrategy": "hybrid",
-      "marketCapUsdM": 480,
+      "marketCapUsdM": 360,
       "fy2024RevenueUsdM": 115,
       "aiRevenuePct": 18,
-      "hashrateEH": 5,
-      "description": "Earliest AI pivot (H100 fleet since 2023). Itaipu-hydro Paraguay GPU campus is the growth story; fleet sized in GPU count, not MW.",
-      "ir_url": "https://hivedigitaltechnologies.com/investors"
+      "hashrateEH": 18,
+      "description": "Paraguay (~300 MW, hydro) is a bitcoin-mining platform. The AI arm, BUZZ HPC, runs GPU clouds in Canada and Sweden with ~$185M contracted annual revenue; a 320 MW Toronto-area AI site is planned. Hashrate is an estimate (~2% of network).",
+      "ir_url": "https://hivedigitaltechnologies.com/investors",
+      "latestQuarter": {
+        "period": "Q2 FY27",
+        "revenueUsdM": 84.9,
+        "aiRevenueUsdM": 8.8
+      }
     },
     {
       "ticker": "IREN",
-      "name": "IREN Limited (Iris Energy)",
+      "name": "IREN Limited",
       "exchange": "NASDAQ",
       "color": "#ec4899",
       "hqCity": "Sydney",
       "hqCountry": "Australia",
-      "aiStrategy": "hybrid",
-      "marketCapUsdM": 9800,
+      "aiStrategy": "pureplay_ai",
+      "marketCapUsdM": 5770,
       "fy2024RevenueUsdM": 189,
       "aiRevenuePct": 22,
-      "hashrateEH": 40,
-      "description": "Multi-GW pipeline (Childress 750MW, Sweetwater 2GW). Grid-connection agreements secured ahead of peers; GPU cloud live.",
-      "ir_url": "https://investors.iren.com"
+      "description": "Now mostly an AI cloud: 88% of revenue in the latest quarter, with bitcoin mining due to end by 31 Dec 2026. Microsoft accepted the first of four 50 MW Childress deployments in Aug 2026; the 2 GW Sweetwater hub is under construction.",
+      "ir_url": "https://investors.iren.com",
+      "latestQuarter": {
+        "period": "Q1 FY27",
+        "revenueUsdM": 228,
+        "aiRevenueUsdM": 200
+      }
     },
     {
       "ticker": "WULF",
@@ -85,12 +107,16 @@
       "hqCity": "Easton, MD",
       "hqCountry": "USA",
       "aiStrategy": "pureplay_ai",
-      "marketCapUsdM": 2400,
+      "marketCapUsdM": 5400,
       "fy2024RevenueUsdM": 140,
       "aiRevenuePct": 27,
-      "hashrateEH": 13,
-      "description": "Lake Mariner zero-carbon HPC flagship. Core42 10-yr anchor + Fluidstack. Cayuga campus planned. Structural moat = hydro grid.",
-      "ir_url": "https://www.terawulf.com/investors"
+      "description": "HPC leasing was 83% of revenue in Q3 2026. Lake Mariner, NY has 102 MW of AI capacity live and 336 MW more being built; a ~$19B, 20-year Anthropic lease anchors the new Justified campus in Kentucky.",
+      "ir_url": "https://www.terawulf.com/investors",
+      "latestQuarter": {
+        "period": "Q3 26",
+        "revenueUsdM": 76.2,
+        "aiRevenueUsdM": 63
+      }
     },
     {
       "ticker": "CORZ",
@@ -100,12 +126,15 @@
       "hqCity": "Austin, TX",
       "hqCountry": "USA",
       "aiStrategy": "pureplay_ai",
-      "marketCapUsdM": 4100,
+      "marketCapUsdM": 3660,
       "fy2024RevenueUsdM": 510,
       "aiRevenuePct": 39,
-      "hashrateEH": 20,
-      "description": "Largest AI colocation pivot by contracted $. CoreWeave 12-yr contracts >$10B; Denton + Muskogee as HPC conversions.",
-      "ir_url": "https://investors.corescientific.com"
+      "description": "Exiting bitcoin mining by the end of 2026. 485 of 590 MW leased to CoreWeave is now billing, and a new ~530 MW programme with AMD starts delivering in 2027. Total revenue for Q3 not captured; AI figure is colocation revenue.",
+      "ir_url": "https://investors.corescientific.com",
+      "latestQuarter": {
+        "period": "Q3 26",
+        "aiRevenueUsdM": 215
+      }
     },
     {
       "ticker": "APLD",
@@ -115,11 +144,11 @@
       "hqCity": "Dallas, TX",
       "hqCountry": "USA",
       "aiStrategy": "pureplay_ai",
-      "marketCapUsdM": 1300,
+      "marketCapUsdM": 5020,
       "fy2024RevenueUsdM": 166,
       "aiRevenuePct": 78,
       "hashrateEH": 0,
-      "description": "Functionally pure HPC. Ellendale CoreWeave-anchored 400MW. Only TX site remains BTC hosting and may be divested.",
+      "description": "AI data-centre landlord: ~1.56 GW leased across five campuses (North Dakota, Louisiana, Alabama) plus a new 150 MW lease at an undisclosed site. Only Polaris Forge 1 (250 MW, CoreWeave) is live so far. Still hosts bitcoin miners for others at Jamestown and Ellendale.",
       "ir_url": "https://ir.applieddigital.com"
     },
     {
@@ -130,12 +159,16 @@
       "hqCity": "Fort Lauderdale, FL",
       "hqCountry": "USA",
       "aiStrategy": "exploring",
-      "marketCapUsdM": 5600,
+      "marketCapUsdM": 2160,
       "fy2024RevenueUsdM": 656,
       "aiRevenuePct": 3,
-      "hashrateEH": 55,
-      "description": "Largest hashrate + large balance sheet. Sold ~15k BTC ($1.1B) in Mar 2026 to fund debt paydown and AI pivot seed; Abu Dhabi JV.",
-      "ir_url": "https://ir.mara.com"
+      "hashrateEH": 71.2,
+      "description": "Largest miner by hashrate (71 EH/s). Buying the 485 MW Long Ridge gas plant in Ohio and holds rights to up to 2 GW in Matagorda County, TX. Aims to sign its first two AI leases before year-end, but none signed yet.",
+      "ir_url": "https://ir.mara.com",
+      "latestQuarter": {
+        "period": "Q3 26",
+        "revenueUsdM": 164.2
+      }
     },
     {
       "ticker": "RIOT",
@@ -144,28 +177,65 @@
       "color": "#ef4444",
       "hqCity": "Castle Rock, CO",
       "hqCountry": "USA",
-      "aiStrategy": "exploring",
-      "marketCapUsdM": 3200,
+      "aiStrategy": "hybrid",
+      "marketCapUsdM": 6620,
       "fy2024RevenueUsdM": 377,
       "aiRevenuePct": 2,
-      "hashrateEH": 36,
-      "description": "Corsicana 1GW + Rockdale 700MW. BTC-dominant; HPC conversion on Corsicana exploratory, not contracted.",
-      "ir_url": "https://www.riotplatforms.com/investors"
+      "hashrateEH": 44.9,
+      "description": "Big pivot in 2026: 1,151 MW of AI capacity leased (~$38B contracted), led by leasing the whole Corsicana campus (910 MW) to an unnamed frontier AI lab. Still mining at 44.9 EH/s meanwhile.",
+      "ir_url": "https://www.riotplatforms.com/investors",
+      "latestQuarter": {
+        "period": "Q3 26",
+        "revenueUsdM": 181.4,
+        "aiRevenueUsdM": 18.4
+      }
     },
     {
       "ticker": "CIFR",
-      "name": "Cipher Mining Inc.",
+      "name": "Cipher Digital Inc. (formerly Cipher Mining)",
       "exchange": "NASDAQ",
       "color": "#14b8a6",
       "hqCity": "New York, NY",
       "hqCountry": "USA",
       "aiStrategy": "hybrid",
-      "marketCapUsdM": 1900,
+      "marketCapUsdM": 2590,
       "fy2024RevenueUsdM": 151,
       "aiRevenuePct": 5,
-      "hashrateEH": 13,
-      "description": "Barber Lake announced as 500MW HPC conversion. Revenue still ~all BTC; HPC monetisation inflects FY2026.",
-      "ir_url": "https://investors.ciphermining.com"
+      "description": "Renamed Cipher Digital. First AI rent came in Q3 2026 at Black Pearl (AWS). Barber Lake lease extended to 20 years (~$9.1B). Development pipeline of ~5.9 GW, including the 1 GW Colchis site.",
+      "ir_url": "https://investors.ciphermining.com",
+      "latestQuarter": {
+        "period": "Q3 26",
+        "revenueUsdM": 26.7,
+        "aiRevenueUsdM": 5.9
+      }
+    },
+    {
+      "ticker": "GLXY",
+      "name": "Galaxy Digital Inc.",
+      "exchange": "NASDAQ",
+      "color": "#84cc16",
+      "hqCity": "New York, NY",
+      "hqCountry": "USA",
+      "aiStrategy": "hybrid",
+      "description": "Crypto finance firm that turned its Helios bitcoin mine in West Texas into an AI campus. 133 MW delivered to CoreWeave in July 2026; CoreWeave has committed to 526 MW in total. Market cap not captured (figures conflict).",
+      "ir_url": "https://investor.galaxy.com"
+    },
+    {
+      "ticker": "KEEL",
+      "name": "Keel Infrastructure Corp. (formerly Bitfarms)",
+      "exchange": "NASDAQ",
+      "color": "#60a5fa",
+      "hqCity": "New York, NY",
+      "hqCountry": "USA",
+      "aiStrategy": "hybrid",
+      "marketCapUsdM": 1190,
+      "latestQuarter": {
+        "period": "Q3 26",
+        "revenueUsdM": 27.6,
+        "aiRevenueUsdM": 0
+      },
+      "description": "Bitfarms renamed itself Keel in April 2026 and moved to the US to focus on AI data centres. Building at Moses Lake, WA (first AI revenue 2027) and permitting Panther Creek and Sharon in Pennsylvania. No AI lease signed yet. Market cap is for the former BITF listing.",
+      "ir_url": "https://ir.keelinfra.com"
     }
   ],
   "sites": [
@@ -173,79 +243,178 @@
       "id": "corz-denton",
       "companyTicker": "CORZ",
       "name": "Denton",
-      "location": { "lat": 33.2148, "lng": -97.1331, "city": "Denton", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 200, "plannedMW": 200, "finalTargetMW": 400 },
-      "workload": { "btcMiningPct": 0, "aiHpcPct": 100 },
+      "location": {
+        "lat": 33.2148,
+        "lng": -97.1331,
+        "city": "Denton",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 260
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
       "powerSourceDetail": "ERCOT — CoreWeave HPC hosting",
-      "status": "under_construction",
+      "status": "operational",
       "commissioned": "2025",
-      "tenants": ["CoreWeave"],
-      "notes": "Flagship CoreWeave hosting conversion anchoring 12-yr >$10B contract. Phase 1 live; Phase 2 under construction.",
-      "sources": [
-        { "label": "Core Scientific IR — CoreWeave agreements", "url": "https://investors.corescientific.com/news-releases", "date": "2026-04-21" }
+      "tenants": [
+        "CoreWeave"
       ],
-      "confidence": "high"
+      "notes": "~260 MW of CoreWeave capacity leased and billing (critical IT). Largest of Core Scientific's five CoreWeave campuses.",
+      "sources": [
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "Core Scientific Q3 2026 call summary (BigGo Finance)",
+          "url": "https://finance.biggo.com/news/US_CORZ_2026-11-05",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "medium"
     },
     {
       "id": "corz-muskogee",
       "companyTicker": "CORZ",
       "name": "Muskogee",
-      "location": { "lat": 35.7479, "lng": -95.3697, "city": "Muskogee", "region": "OK", "country": "USA" },
-      "capacity": { "currentMW": 160, "plannedMW": 100 },
-      "workload": { "btcMiningPct": 40, "aiHpcPct": 60 },
+      "location": {
+        "lat": 35.7479,
+        "lng": -95.3697,
+        "city": "Muskogee",
+        "region": "OK",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 70
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
-      "status": "under_construction",
-      "notes": "Converting portion of BTC capacity to CoreWeave HPC under expanded contract.",
+      "status": "operational",
+      "notes": "CoreWeave space substantially complete and billing. AMD holds reservation rights here. Per-site MW not disclosed: ~155 MW is split across Muskogee, Marble and Austin, so this figure is an estimate.",
       "sources": [
-        { "label": "Core Scientific 10-K FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001839341&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "low",
+      "tenants": [
+        "CoreWeave"
+      ]
     },
     {
       "id": "corz-marble",
       "companyTicker": "CORZ",
       "name": "Marble",
-      "location": { "lat": 35.5123, "lng": -83.9415, "city": "Marble", "region": "NC", "country": "USA" },
-      "capacity": { "currentMW": 90 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 35.5123,
+        "lng": -83.9415,
+        "city": "Marble",
+        "region": "NC",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 70
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
       "status": "operational",
       "sources": [
-        { "label": "Core Scientific site portfolio", "url": "https://investors.corescientific.com/news-releases", "date": "2026-04-21" }
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "low",
+      "tenants": [
+        "CoreWeave"
+      ],
+      "notes": "Converted from bitcoin mining; CoreWeave space substantially complete and billing. MW is an estimate (see Muskogee)."
     },
     {
       "id": "corz-calvert",
       "companyTicker": "CORZ",
       "name": "Calvert City",
-      "location": { "lat": 37.0348, "lng": -88.3495, "city": "Calvert City", "region": "KY", "country": "USA" },
-      "capacity": { "currentMW": 150 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 37.0348,
+        "lng": -88.3495,
+        "city": "Calvert City",
+        "region": "KY",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 150
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "grid",
       "status": "operational",
       "sources": [
-        { "label": "Core Scientific 10-K FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001839341&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "Core Scientific Q3 2026 call summary (BigGo Finance)",
+          "url": "https://finance.biggo.com/news/US_CORZ_2026-11-05",
+          "date": "2026-11-05"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "notes": "Bitcoin mining being wound down (company exits mining in Q4 2026). Part of ~170 MW of uncommitted power (with Grand Forks, ND) being marketed to AI tenants."
     },
     {
       "id": "wulf-lake-mariner",
       "companyTicker": "WULF",
       "name": "Lake Mariner",
-      "location": { "lat": 43.3173, "lng": -78.6928, "city": "Somerset", "region": "NY", "country": "USA" },
-      "capacity": { "currentMW": 245, "plannedMW": 250, "finalTargetMW": 750 },
-      "workload": { "btcMiningPct": 60, "aiHpcPct": 40 },
+      "location": {
+        "lat": 43.3173,
+        "lng": -78.6928,
+        "city": "Somerset",
+        "region": "NY",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 102,
+        "plannedMW": 336,
+        "finalTargetMW": 438
+      },
+      "workload": {
+        "btcMiningPct": 20,
+        "aiHpcPct": 80
+      },
       "powerSource": "hydro",
-      "powerSourceDetail": "Niagara region — >90% zero-carbon",
+      "powerSourceDetail": "Niagara region, mostly zero-carbon",
       "status": "under_construction",
       "commissioned": "2023",
-      "tenants": ["Core42", "Fluidstack"],
-      "notes": "Phased HPC buildout. Core42 10-year agreement anchors initial HPC phases. Zero-carbon grid is the structural moat.",
+      "tenants": [
+        "Core42",
+        "Fluidstack"
+      ],
+      "notes": "102 MW of AI capacity (critical IT) earning rent; 336 MW more (CB-4, CB-5) under construction, phased from Q4 2026 to early 2027. Parts of the bitcoin mine still run while being repurposed. MW now shown as critical IT, not total power.",
       "sources": [
-        { "label": "TeraWulf Lake Mariner HPC overview", "url": "https://www.terawulf.com/hpc", "date": "2026-04-21" },
-        { "label": "TeraWulf 10-K FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001083301&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "TeraWulf Q3 2026 results",
+          "url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results",
+          "date": "2026-11-06"
+        }
       ],
       "confidence": "high"
     },
@@ -253,14 +422,31 @@
       "id": "wulf-cayuga",
       "companyTicker": "WULF",
       "name": "Cayuga",
-      "location": { "lat": 42.5939, "lng": -76.8205, "city": "Lansing", "region": "NY", "country": "USA" },
-      "capacity": { "currentMW": 0, "plannedMW": 150, "finalTargetMW": 400 },
-      "workload": { "btcMiningPct": 0, "aiHpcPct": 100 },
+      "location": {
+        "lat": 42.5939,
+        "lng": -76.8205,
+        "city": "Lansing",
+        "region": "NY",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 150,
+        "finalTargetMW": 400
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
       "status": "planned",
-      "notes": "Second NY HPC campus announced, planning stage.",
+      "notes": "Second NY campus. An 80-year site lease was signed in 2025 with AI build-out from 2027; no new update in the Q3 2026 results.",
       "sources": [
-        { "label": "TeraWulf investor update", "url": "https://www.terawulf.com/investors", "date": "2026-04-21" }
+        {
+          "label": "TeraWulf investor update",
+          "url": "https://www.terawulf.com/investors",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "low"
     },
@@ -268,17 +454,38 @@
       "id": "iren-childress",
       "companyTicker": "IREN",
       "name": "Childress",
-      "location": { "lat": 34.4265, "lng": -100.2043, "city": "Childress", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 350, "plannedMW": 400, "finalTargetMW": 750 },
-      "workload": { "btcMiningPct": 55, "aiHpcPct": 45 },
+      "location": {
+        "lat": 34.4265,
+        "lng": -100.2043,
+        "city": "Childress",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 750
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "mixed",
       "powerSourceDetail": "ERCOT — high wind/solar penetration",
       "status": "operational",
-      "tenants": ["Microsoft (GB300 cluster)", "NVIDIA H200"],
-      "notes": "Anchor of IREN's $9.7B Microsoft 5-yr AI hosting deal — 200MW dedicated to ~76k GB300 GPUs. Remaining capacity BTC-dominant but scheduled to flip.",
+      "tenants": [
+        "Microsoft (GB300 cluster)"
+      ],
+      "notes": "Microsoft accepted Horizon 1 (first of four 50 MW halls) in Aug 2026; Horizons 2 to 4 in late-stage construction. Rest of the site being retrofitted for air-cooled AI as IREN ends mining by 31 Dec 2026. A Microsoft network change delayed full revenue to early 2027.",
       "sources": [
-        { "label": "IREN Microsoft AI hosting announcement", "url": "https://investors.iren.com/reports-presentations", "date": "2026-04-21" },
-        { "label": "IREN Q4 FY2024 results", "url": "https://investors.iren.com/reports-presentations", "date": "2026-04-21" }
+        {
+          "label": "IREN Q1 FY27 results",
+          "url": "https://www.stocktitan.net/news/IREN/iren-reports-q1-fy27-lc81x681t2tu.html",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "IREN Q1 FY27 earnings review (Delphis Lens)",
+          "url": "https://delphislens.substack.com/p/iren-q1-fy27-earnings-review",
+          "date": "2026-11-06"
+        }
       ],
       "confidence": "high"
     },
@@ -286,15 +493,32 @@
       "id": "iren-sweetwater1",
       "companyTicker": "IREN",
       "name": "Sweetwater 1",
-      "location": { "lat": 32.4712, "lng": -100.4059, "city": "Sweetwater", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 0, "plannedMW": 1400, "finalTargetMW": 2000 },
-      "workload": { "btcMiningPct": 0, "aiHpcPct": 100 },
+      "location": {
+        "lat": 32.4712,
+        "lng": -100.4059,
+        "city": "Sweetwater",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 1400,
+        "finalTargetMW": 2000
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
       "powerSourceDetail": "ERCOT, 2GW grid connection secured",
       "status": "under_construction",
-      "notes": "Long-lead 2GW AI-dedicated campus. Grid connection agreement in hand.",
+      "notes": "Liquid-cooled AI halls well under way; NVIDIA Vera Rubin systems due later in 2027. Part of the 2 GW Sweetwater hub (conditionally included in ERCOT Batch Zero).",
       "sources": [
-        { "label": "IREN Sweetwater announcement", "url": "https://investors.iren.com/reports-presentations", "date": "2026-04-21" }
+        {
+          "label": "IREN Q1 FY27 results",
+          "url": "https://www.stocktitan.net/news/IREN/iren-reports-q1-fy27-lc81x681t2tu.html",
+          "date": "2026-11-05"
+        }
       ],
       "confidence": "high"
     },
@@ -302,44 +526,95 @@
       "id": "iren-canal-flats",
       "companyTicker": "IREN",
       "name": "Canal Flats",
-      "location": { "lat": 50.1593, "lng": -115.8499, "city": "Canal Flats", "region": "BC", "country": "Canada" },
-      "capacity": { "currentMW": 30 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 50.1593,
+        "lng": -115.8499,
+        "city": "Canal Flats",
+        "region": "BC",
+        "country": "Canada"
+      },
+      "capacity": {
+        "currentMW": 30
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "hydro",
       "status": "operational",
       "sources": [
-        { "label": "IREN BC hydro operations", "url": "https://iren.com/sites", "date": "2026-04-21" }
+        {
+          "label": "IREN BC hydro operations",
+          "url": "https://iren.com/sites",
+          "date": "2026-04-21"
+        }
       ],
-      "confidence": "high"
+      "confidence": "medium",
+      "notes": "Small hydro site. Latest results do not mention it; IREN is ending bitcoin mining by 31 Dec 2026, so its future use is unclear."
     },
     {
       "id": "iren-prince-george",
       "companyTicker": "IREN",
       "name": "Prince George",
-      "location": { "lat": 53.9171, "lng": -122.7497, "city": "Prince George", "region": "BC", "country": "Canada" },
-      "capacity": { "currentMW": 50 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 53.9171,
+        "lng": -122.7497,
+        "city": "Prince George",
+        "region": "BC",
+        "country": "Canada"
+      },
+      "capacity": {
+        "currentMW": 50
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "hydro",
       "status": "operational",
       "sources": [
-        { "label": "IREN BC hydro operations", "url": "https://iren.com/sites", "date": "2026-04-21" }
+        {
+          "label": "IREN Q1 FY27 results",
+          "url": "https://www.stocktitan.net/news/IREN/iren-reports-q1-fy27-lc81x681t2tu.html",
+          "date": "2026-11-05"
+        }
       ],
-      "confidence": "high"
+      "confidence": "medium",
+      "notes": "Runs H100 GPU cloud contracts. IREN is ending bitcoin mining by 31 Dec 2026."
     },
     {
       "id": "apld-ellendale",
       "companyTicker": "APLD",
-      "name": "Ellendale Campus",
-      "location": { "lat": 46.0011, "lng": -98.5276, "city": "Ellendale", "region": "ND", "country": "USA" },
-      "capacity": { "currentMW": 100, "plannedMW": 300, "finalTargetMW": 400 },
-      "workload": { "btcMiningPct": 0, "aiHpcPct": 100 },
+      "name": "Polaris Forge 1 (Ellendale)",
+      "location": {
+        "lat": 46.0011,
+        "lng": -98.5276,
+        "city": "Ellendale",
+        "region": "ND",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 250,
+        "plannedMW": 150,
+        "finalTargetMW": 400
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "wind",
       "powerSourceDetail": "North Dakota wind — low LCOE",
       "status": "under_construction",
-      "tenants": ["CoreWeave"],
-      "notes": "Multi-building HPC campus. CoreWeave anchor tenant. One of the larger pure-AI sites operated by a former miner.",
+      "tenants": [
+        "CoreWeave"
+      ],
+      "notes": "Buildings 1 and 2 (250 MW critical IT) live for CoreWeave; Building 3 (150 MW) due 1H 2027. ~15-year lease worth ~$10.7B.",
       "sources": [
-        { "label": "Applied Digital Ellendale updates", "url": "https://ir.applieddigital.com/news-events/press-releases", "date": "2026-04-21" }
+        {
+          "label": "Applied Digital investor presentation (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm",
+          "date": "2026-11-23"
+        }
       ],
       "confidence": "high"
     },
@@ -347,60 +622,125 @@
       "id": "apld-jamestown",
       "companyTicker": "APLD",
       "name": "Jamestown",
-      "location": { "lat": 46.9105, "lng": -98.7084, "city": "Jamestown", "region": "ND", "country": "USA" },
-      "capacity": { "currentMW": 100 },
-      "workload": { "btcMiningPct": 0, "aiHpcPct": 100 },
+      "location": {
+        "lat": 46.9105,
+        "lng": -98.7084,
+        "city": "Jamestown",
+        "region": "ND",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 106
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "wind",
       "status": "operational",
-      "notes": "HPC hosting facility, pre-dates Ellendale scale-up.",
+      "notes": "Correction: this is a bitcoin hosting site (MARA is the key customer), not AI. Applied Digital owns no miners itself. MW split between Jamestown and Ellendale hosting (~286 MW total) is from earlier filings.",
       "sources": [
-        { "label": "Applied Digital 10-K", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001717099&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "Applied Digital investor presentation (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm",
+          "date": "2026-11-23"
+        }
       ],
-      "confidence": "high"
+      "confidence": "medium",
+      "tenants": [
+        "MARA (hosting)"
+      ]
     },
     {
-      "id": "apld-garden-city",
-      "companyTicker": "APLD",
+      "id": "mara-garden-city",
+      "companyTicker": "MARA",
       "name": "Garden City",
-      "location": { "lat": 31.8718, "lng": -101.4846, "city": "Garden City", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 200 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
-      "powerSource": "grid",
+      "location": {
+        "lat": 31.8718,
+        "lng": -101.4846,
+        "city": "Garden City",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 200
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "mixed",
       "status": "operational",
-      "tenants": ["MARA (hosting)"],
-      "notes": "BTC hosting site — legacy segment; management has flagged possible divestiture.",
+      "notes": "Bought by MARA from Applied Digital in 2024 (~$87M). Next to a wind farm.",
       "sources": [
-        { "label": "Applied Digital 10-K", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001717099&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "MARA buys Garden City from Applied Digital",
+          "url": "https://theenergymag.com/news/2024-03-15/marathon-bitcoin-mining-applied-digital-garden-city-acquire",
+          "date": "2024-03-15"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "powerSourceDetail": "ERCOT grid plus adjacent wind farm"
     },
     {
       "id": "hut-vega",
       "companyTicker": "HUT",
       "name": "Vega (Highbank)",
-      "location": { "lat": 35.2424, "lng": -102.4266, "city": "Vega", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 0, "plannedMW": 205, "finalTargetMW": 205 },
-      "workload": { "btcMiningPct": 0, "aiHpcPct": 100 },
+      "location": {
+        "lat": 35.2424,
+        "lng": -102.4266,
+        "city": "Vega",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 205,
+        "finalTargetMW": 205
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
-      "status": "planned",
-      "notes": "AI-only greenfield site announced as Hut 8's flagship HPC campus.",
+      "status": "announced",
+      "notes": "The AI colocation agreement at Vega was terminated in 2026, which cut Hut 8's data-centre revenue in Q3. Future use unclear.",
       "sources": [
-        { "label": "Hut 8 AI/HPC strategy update", "url": "https://hut8.com/investors", "date": "2026-04-21" }
+        {
+          "label": "Hut 8 Q3 2026 earnings call transcript",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/hut-8-hut-q3-2026-earnings-call-transcript/",
+          "date": "2026-11-04"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "id": "hut-salt-creek",
       "companyTicker": "HUT",
       "name": "Salt Creek (Alpha)",
-      "location": { "lat": 41.1017, "lng": -78.4317, "city": "Salt Creek", "region": "PA", "country": "USA" },
-      "capacity": { "currentMW": 75 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 41.1017,
+        "lng": -78.4317,
+        "city": "Salt Creek",
+        "region": "PA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 75
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "gas",
       "powerSourceDetail": "Behind-the-meter natural gas",
       "status": "operational",
       "sources": [
-        { "label": "Hut 8 site portfolio", "url": "https://hut8.com/investors", "date": "2026-04-21" }
+        {
+          "label": "Hut 8 site portfolio",
+          "url": "https://hut8.com/investors",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "medium"
     },
@@ -408,13 +748,28 @@
       "id": "hut-medicine-hat",
       "companyTicker": "HUT",
       "name": "Medicine Hat",
-      "location": { "lat": 50.0421, "lng": -110.6779, "city": "Medicine Hat", "region": "AB", "country": "Canada" },
-      "capacity": { "currentMW": 100 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 50.0421,
+        "lng": -110.6779,
+        "city": "Medicine Hat",
+        "region": "AB",
+        "country": "Canada"
+      },
+      "capacity": {
+        "currentMW": 100
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "gas",
       "status": "operational",
       "sources": [
-        { "label": "Hut 8 Canadian operations", "url": "https://hut8.com/investors", "date": "2026-04-21" }
+        {
+          "label": "Hut 8 Canadian operations",
+          "url": "https://hut8.com/investors",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "medium"
     },
@@ -422,101 +777,219 @@
       "id": "btdr-rockdale",
       "companyTicker": "BTDR",
       "name": "Rockdale",
-      "location": { "lat": 30.6552, "lng": -97.0017, "city": "Rockdale", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 180 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 30.6552,
+        "lng": -97.0017,
+        "city": "Rockdale",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 563,
+        "plannedMW": 179,
+        "finalTargetMW": 742
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "grid",
       "status": "operational",
       "sources": [
-        { "label": "Bitdeer 20-F FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001964738&type=20-F", "date": "2026-04-21" }
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "high",
+      "notes": "563 MW online, mining. 179 MW extra load being energised from Q4 2026. Bitdeer is actively evaluating an AI conversion and bought ~200 nearby acres in Aug 2026."
     },
     {
       "id": "btdr-knoxville",
       "companyTicker": "BTDR",
       "name": "Knoxville",
-      "location": { "lat": 35.9606, "lng": -83.9207, "city": "Knoxville", "region": "TN", "country": "USA" },
-      "capacity": { "currentMW": 75 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 35.9606,
+        "lng": -83.9207,
+        "city": "Knoxville",
+        "region": "TN",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 55
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
-      "status": "operational",
+      "status": "under_construction",
       "sources": [
-        { "label": "Bitdeer site map", "url": "https://www.bitdeer.com", "date": "2026-04-21" }
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "notes": "Being converted from mining to AI cloud (Vera Rubin GPUs). Energisation slipped to Q4 2027 because of power-equipment delays."
     },
     {
       "id": "btdr-tydal",
       "companyTicker": "BTDR",
       "name": "Tydal",
-      "location": { "lat": 63.0392, "lng": 11.5358, "city": "Tydal", "region": "Trøndelag", "country": "Norway" },
-      "capacity": { "currentMW": 150, "plannedMW": 225 },
-      "workload": { "btcMiningPct": 80, "aiHpcPct": 20 },
+      "location": {
+        "lat": 63.0392,
+        "lng": 11.5358,
+        "city": "Tydal",
+        "region": "Trøndelag",
+        "country": "Norway"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 121,
+        "finalTargetMW": 164
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "hydro",
       "powerSourceDetail": "Nordic hydro, 100% renewable",
       "status": "under_construction",
-      "notes": "Cloud/HPC segment anchor in Europe. AI capacity being phased in.",
+      "notes": "Being converted from mining to AI. 121 MW (IT) on a 16-year lease (~$4.7B) to Volta, whose end customer is an AI lab; phases ready Q4 2026 and Q1 2027. A third 43 MW phase is unleased.",
       "sources": [
-        { "label": "Bitdeer Tydal expansion", "url": "https://www.bitdeer.com/newsroom", "date": "2026-04-21" }
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "high",
+      "tenants": [
+        "Volta Tydal (for an AI lab)"
+      ]
     },
     {
       "id": "btdr-gedu",
       "companyTicker": "BTDR",
       "name": "Gedu",
-      "location": { "lat": 26.9260, "lng": 89.5350, "city": "Gedu", "region": "Chukha", "country": "Bhutan" },
-      "capacity": { "currentMW": 100 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 26.926,
+        "lng": 89.535,
+        "city": "Gedu",
+        "region": "Chukha",
+        "country": "Bhutan"
+      },
+      "capacity": {
+        "currentMW": 100
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "hydro",
       "status": "operational",
       "sources": [
-        { "label": "Bitdeer Bhutan JV", "url": "https://www.bitdeer.com/newsroom", "date": "2026-04-21" }
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
       ],
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "id": "hive-boden",
       "companyTicker": "HIVE",
       "name": "Boden",
-      "location": { "lat": 65.8253, "lng": 21.6883, "city": "Boden", "region": "Norrbotten", "country": "Sweden" },
-      "capacity": { "currentMW": 35 },
-      "workload": { "btcMiningPct": 85, "aiHpcPct": 15 },
+      "location": {
+        "lat": 65.8253,
+        "lng": 21.6883,
+        "city": "Boden",
+        "region": "Norrbotten",
+        "country": "Sweden"
+      },
+      "capacity": {
+        "currentMW": 32
+      },
+      "workload": {
+        "btcMiningPct": 85,
+        "aiHpcPct": 15
+      },
       "powerSource": "hydro",
       "status": "operational",
       "sources": [
-        { "label": "HIVE operations overview", "url": "https://hivedigitaltechnologies.com/operations", "date": "2026-04-21" }
+        {
+          "label": "HIVE Q2 FY2027 results",
+          "url": "https://www.hivedigitaltechnologies.com/news/hive-reports-q2-revenue-of-849-million-with-ai-gpu-revenue-expanding-70-as-dual-engine-model-drives-resilience-with-139-million-in-cash-on-the-balance-sheet/",
+          "date": "2026-11-09"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "notes": "Letter of intent signed for long-term AI colocation (~$45M a year potential); not yet a binding contract."
     },
     {
       "id": "hive-lachute",
       "companyTicker": "HIVE",
       "name": "Lachute",
-      "location": { "lat": 45.6500, "lng": -74.3333, "city": "Lachute", "region": "QC", "country": "Canada" },
-      "capacity": { "currentMW": 30 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 45.65,
+        "lng": -74.3333,
+        "city": "Lachute",
+        "region": "QC",
+        "country": "Canada"
+      },
+      "capacity": {
+        "currentMW": 30
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "hydro",
       "status": "operational",
       "sources": [
-        { "label": "HIVE Canadian ops", "url": "https://hivedigitaltechnologies.com/operations", "date": "2026-04-21" }
+        {
+          "label": "HIVE Canadian ops",
+          "url": "https://hivedigitaltechnologies.com/operations",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "medium"
     },
     {
       "id": "hive-yguazu",
       "companyTicker": "HIVE",
-      "name": "Yguazú GPU Campus",
-      "location": { "lat": -25.4167, "lng": -55.0833, "city": "Yguazú", "region": "Alto Paraná", "country": "Paraguay" },
-      "capacity": { "currentMW": 100, "plannedMW": 200 },
-      "workload": { "btcMiningPct": 40, "aiHpcPct": 60 },
+      "name": "Yguazú (Paraguay)",
+      "location": {
+        "lat": -25.4167,
+        "lng": -55.0833,
+        "city": "Yguazú",
+        "region": "Alto Paraná",
+        "country": "Paraguay"
+      },
+      "capacity": {
+        "currentMW": 200,
+        "plannedMW": 100,
+        "finalTargetMW": 300
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "hydro",
       "powerSourceDetail": "Itaipu hydro — cheapest large-scale renewable in the Americas",
-      "status": "under_construction",
-      "notes": "GPU HPC pivot centered here. Large H100/H200 fleet planned.",
+      "status": "operational",
+      "notes": "Correction: Paraguay is HIVE's ~300 MW bitcoin-mining platform, not a GPU campus. An extra 100 MW supply deal at Yguazú is due to switch on in Q4 2026 (not yet allocated).",
       "sources": [
-        { "label": "HIVE Paraguay HPC buildout", "url": "https://hivedigitaltechnologies.com/news", "date": "2026-04-21" }
+        {
+          "label": "HIVE Q2 FY2027 results",
+          "url": "https://www.hivedigitaltechnologies.com/news/hive-reports-q2-revenue-of-849-million-with-ai-gpu-revenue-expanding-70-as-dual-engine-model-drives-resilience-with-139-million-in-cash-on-the-balance-sheet/",
+          "date": "2026-11-09"
+        }
       ],
       "confidence": "medium"
     },
@@ -524,13 +997,28 @@
       "id": "mara-granbury",
       "companyTicker": "MARA",
       "name": "Granbury",
-      "location": { "lat": 32.4421, "lng": -97.7942, "city": "Granbury", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 280 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 32.4421,
+        "lng": -97.7942,
+        "city": "Granbury",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 280
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "grid",
       "status": "operational",
       "sources": [
-        { "label": "MARA 10-K FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001507605&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "MARA 10-K FY2024",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001507605&type=10-K",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "medium"
     },
@@ -538,29 +1026,62 @@
       "id": "mara-kearney",
       "companyTicker": "MARA",
       "name": "Kearney",
-      "location": { "lat": 40.6995, "lng": -99.0817, "city": "Kearney", "region": "NE", "country": "USA" },
-      "capacity": { "currentMW": 125 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 40.6995,
+        "lng": -99.0817,
+        "city": "Kearney",
+        "region": "NE",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 125
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "grid",
       "status": "operational",
       "sources": [
-        { "label": "MARA site disclosures", "url": "https://ir.mara.com/news-events/press-releases", "date": "2026-04-21" }
+        {
+          "label": "MARA Q3 2026 shareholder letter (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1507605/000150760526000026/q326shareholderletter.htm",
+          "date": "2026-11-09"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "notes": "Pre-development for AI use well advanced. MARA hopes to sign two AI leases (sites include Kearney and Hannibal, OH) before year-end, though that could slip into 2027."
     },
     {
       "id": "mara-abu-dhabi",
       "companyTicker": "MARA",
       "name": "Abu Dhabi JV",
-      "location": { "lat": 24.4539, "lng": 54.3773, "city": "Abu Dhabi", "region": "Abu Dhabi", "country": "UAE" },
-      "capacity": { "currentMW": 250 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 24.4539,
+        "lng": 54.3773,
+        "city": "Abu Dhabi",
+        "region": "Abu Dhabi",
+        "country": "UAE"
+      },
+      "capacity": {
+        "currentMW": 250
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "mixed",
       "status": "operational",
-      "tenants": ["Zero Two"],
+      "tenants": [
+        "Zero Two"
+      ],
       "notes": "Joint venture with Zero Two / ADQ for large-scale BTC mining in UAE.",
       "sources": [
-        { "label": "MARA MENA partnership disclosures", "url": "https://ir.mara.com/news-events/press-releases", "date": "2026-04-21" }
+        {
+          "label": "MARA MENA partnership disclosures",
+          "url": "https://ir.mara.com/news-events/press-releases",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "low"
     },
@@ -568,42 +1089,108 @@
       "id": "riot-corsicana",
       "companyTicker": "RIOT",
       "name": "Corsicana",
-      "location": { "lat": 32.0954, "lng": -96.4686, "city": "Corsicana", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 400, "plannedMW": 600, "finalTargetMW": 1000 },
-      "workload": { "btcMiningPct": 95, "aiHpcPct": 5 },
+      "location": {
+        "lat": 32.0954,
+        "lng": -96.4686,
+        "city": "Corsicana",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 400,
+        "plannedMW": 910,
+        "finalTargetMW": 1000
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
       "status": "under_construction",
-      "notes": "Flagship 1GW campus. Riot exploring HPC conversion on a subset of the site, not yet contracted.",
+      "notes": "Whole campus leased to an unnamed frontier AI lab: 910 MW (IT), 15-year triple-net land lease, ~$28B (~$54B with extensions). Phases Sep 2027, Jan 2028, Jul 2028. Mining continues until handover; split shows the contracted end state.",
       "sources": [
-        { "label": "Riot Platforms Corsicana build update", "url": "https://www.riotplatforms.com/investors/news-events", "date": "2026-04-21" }
+        {
+          "label": "Riot Q3 2026 results",
+          "url": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/",
+          "date": "2026-11-04"
+        },
+        {
+          "label": "Riot Q3 2026 slides (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001167419/000110465926122368/riot-ex99d2.htm",
+          "date": "2026-11-04"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "high",
+      "tenants": [
+        "Frontier AI lab (unnamed)"
+      ]
     },
     {
       "id": "riot-rockdale",
       "companyTicker": "RIOT",
       "name": "Rockdale (Whinstone)",
-      "location": { "lat": 30.6552, "lng": -97.0017, "city": "Rockdale", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 700 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 30.6552,
+        "lng": -97.0017,
+        "city": "Rockdale",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 700,
+        "plannedMW": 216
+      },
+      "workload": {
+        "btcMiningPct": 65,
+        "aiHpcPct": 35
+      },
       "powerSource": "grid",
-      "status": "operational",
+      "status": "under_construction",
       "sources": [
-        { "label": "Riot 10-K FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001167419&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "Riot Q3 2026 results",
+          "url": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/",
+          "date": "2026-11-04"
+        },
+        {
+          "label": "Riot Q3 2026 slides (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001167419/000110465926122368/riot-ex99d2.htm",
+          "date": "2026-11-04"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "high",
+      "tenants": [
+        "AMD",
+        "Frontier AI lab (unnamed)"
+      ],
+      "notes": "25 MW live for AMD since May 2026 (50 MW by May 2027, options for 150 MW more). 191 MW leased to the same frontier AI lab, due Dec 2027 and Jun 2028. Mining continues on the rest."
     },
     {
       "id": "cifr-odessa",
       "companyTicker": "CIFR",
       "name": "Odessa (Alborz / Bear / Chief)",
-      "location": { "lat": 31.8457, "lng": -102.3676, "city": "Odessa", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 305 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 31.8457,
+        "lng": -102.3676,
+        "city": "Odessa",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 305
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "grid",
       "status": "operational",
       "sources": [
-        { "label": "Cipher Mining 10-K FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819989&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "Cipher Mining 10-K FY2024",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819989&type=10-K",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "medium"
     },
@@ -611,57 +1198,146 @@
       "id": "cifr-barber-lake",
       "companyTicker": "CIFR",
       "name": "Barber Lake",
-      "location": { "lat": 32.2740, "lng": -100.9176, "city": "Colorado City", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 0, "plannedMW": 300, "finalTargetMW": 500 },
-      "workload": { "btcMiningPct": 0, "aiHpcPct": 100 },
+      "location": {
+        "lat": 32.274,
+        "lng": -100.9176,
+        "city": "Colorado City",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 300,
+        "finalTargetMW": 500
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
-      "status": "planned",
-      "notes": "Announced as HPC/AI conversion site. Contracted tenants partially disclosed.",
+      "status": "under_construction",
+      "notes": "Lease amended to 20 years with a leading AI lab via Fluidstack (Google backstops some obligations); ~$9.1B contracted. Data halls due online by end 2026.",
       "sources": [
-        { "label": "Cipher HPC strategy update", "url": "https://investors.ciphermining.com/news-events/press-releases", "date": "2026-04-21" }
+        {
+          "label": "Cipher Digital Q3 2026 update (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001819989/000181998926000047/exh991-q326_earningsxprxvf.htm",
+          "date": "2026-11-02"
+        },
+        {
+          "label": "Cipher Digital 10-K FY2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+          "date": "2026-02-28"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "tenants": [
+        "Fluidstack"
+      ]
     },
     {
       "id": "cifr-black-pearl",
       "companyTicker": "CIFR",
       "name": "Black Pearl",
-      "location": { "lat": 31.5890, "lng": -102.1245, "city": "Ward County", "region": "TX", "country": "USA" },
-      "capacity": { "currentMW": 0, "plannedMW": 300 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 31.589,
+        "lng": -102.1245,
+        "city": "Ward County",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 300
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
       "status": "under_construction",
       "sources": [
-        { "label": "Cipher Mining site updates", "url": "https://investors.ciphermining.com/news-events/press-releases", "date": "2026-04-21" }
+        {
+          "label": "Cipher Digital Q3 2026 update (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001819989/000181998926000047/exh991-q326_earningsxprxvf.htm",
+          "date": "2026-11-02"
+        },
+        {
+          "label": "Cipher Digital 10-K FY2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+          "date": "2026-02-28"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "high",
+      "tenants": [
+        "Amazon Web Services"
+      ],
+      "notes": "15-year AWS lease for ~300 MW (total power). First capacity handed over early and rent started in Q3 2026; more halls being energised."
     },
     {
       "id": "clsk-sandersville",
       "companyTicker": "CLSK",
       "name": "Sandersville",
-      "location": { "lat": 32.9810, "lng": -82.8101, "city": "Sandersville", "region": "GA", "country": "USA" },
-      "capacity": { "currentMW": 75 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 32.981,
+        "lng": -82.8101,
+        "city": "Sandersville",
+        "region": "GA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 75,
+        "plannedMW": 175
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
       "powerSource": "grid",
-      "status": "operational",
-      "notes": "Pure-play BTC. Management publicly de-prioritised AI pivot — counter-example in the roster.",
+      "status": "under_construction",
+      "notes": "20-year triple-net lease with an unnamed high investment-grade tenant, ~$6.6B. First hall Q4 2027, complete spring 2028. Planned MW (~175) is from press coverage; the company did not state it. Mining continues until conversion.",
       "sources": [
-        { "label": "CleanSpark 10-K FY2024", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000827876&type=10-K", "date": "2026-04-21" }
+        {
+          "label": "CleanSpark Q4 FY2026 earnings call",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/cleanspark-clsk-q4-2026-earnings-call-transcript/",
+          "date": "2026-11-24"
+        },
+        {
+          "label": "Energy Mag: CleanSpark $6.6B lease",
+          "url": "https://www.theenergymag.com/news/2026-07-14/cleanspark-ai-data-center-georgia",
+          "date": "2026-07-14"
+        }
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "tenants": [
+        "Investment-grade tech company (unnamed)"
+      ]
     },
     {
       "id": "clsk-dalton",
       "companyTicker": "CLSK",
       "name": "Dalton",
-      "location": { "lat": 34.7698, "lng": -84.9702, "city": "Dalton", "region": "GA", "country": "USA" },
-      "capacity": { "currentMW": 30 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 34.7698,
+        "lng": -84.9702,
+        "city": "Dalton",
+        "region": "GA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 30
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "grid",
       "status": "operational",
       "sources": [
-        { "label": "CleanSpark operations", "url": "https://investors.cleanspark.com", "date": "2026-04-21" }
+        {
+          "label": "CleanSpark operations",
+          "url": "https://investors.cleanspark.com",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "low"
     },
@@ -669,16 +1345,1317 @@
       "id": "clsk-cheyenne",
       "companyTicker": "CLSK",
       "name": "Cheyenne",
-      "location": { "lat": 41.1400, "lng": -104.8202, "city": "Cheyenne", "region": "WY", "country": "USA" },
-      "capacity": { "currentMW": 75 },
-      "workload": { "btcMiningPct": 100, "aiHpcPct": 0 },
+      "location": {
+        "lat": 41.14,
+        "lng": -104.8202,
+        "city": "Cheyenne",
+        "region": "WY",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 75
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
       "powerSource": "grid",
       "status": "operational",
       "notes": "Acquired from Mawson Infrastructure. BTC-only.",
       "sources": [
-        { "label": "CleanSpark press release — Mawson acquisition", "url": "https://investors.cleanspark.com/press-releases", "date": "2026-04-21" }
+        {
+          "label": "CleanSpark press release — Mawson acquisition",
+          "url": "https://investors.cleanspark.com/press-releases",
+          "date": "2026-04-21"
+        }
       ],
       "confidence": "medium"
+    },
+    {
+      "id": "corz-dalton",
+      "companyTicker": "CORZ",
+      "name": "Dalton",
+      "location": {
+        "lat": 34.745,
+        "lng": -84.99,
+        "city": "Dalton",
+        "region": "GA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 75,
+        "plannedMW": 100,
+        "finalTargetMW": 175
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "tenants": [
+        "CoreWeave",
+        "AMD"
+      ],
+      "notes": "~75 of 175 MW billing to CoreWeave; Phase 2 (~100 MW) commissioning, online early 2027. AMD delivery planned 2H 2027.",
+      "sources": [
+        {
+          "label": "Core Scientific Q3 2026 call summary (BigGo Finance)",
+          "url": "https://finance.biggo.com/news/US_CORZ_2026-11-05",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "corz-austin",
+      "companyTicker": "CORZ",
+      "name": "Austin",
+      "location": {
+        "lat": 30.27,
+        "lng": -97.74,
+        "city": "Austin",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 15
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "operational",
+      "tenants": [
+        "CoreWeave"
+      ],
+      "notes": "Small CoreWeave site, substantially complete and billing (seven-year term). MW is an estimate (see Muskogee).",
+      "sources": [
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "corz-pecos",
+      "companyTicker": "CORZ",
+      "name": "Pecos",
+      "location": {
+        "lat": 31.42,
+        "lng": -103.49,
+        "city": "Pecos",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "tenants": [
+        "AMD"
+      ],
+      "notes": "Former bitcoin site, already energised. Part of the ~530 MW AMD programme (with Auburn and Hunt County); first delivery 1H 2027. Per-site MW not disclosed.",
+      "sources": [
+        {
+          "label": "Core Scientific Q3 2026 call summary (BigGo Finance)",
+          "url": "https://finance.biggo.com/news/US_CORZ_2026-11-05",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "corz-auburn",
+      "companyTicker": "CORZ",
+      "name": "Auburn",
+      "location": {
+        "lat": 32.61,
+        "lng": -85.48,
+        "city": "Auburn",
+        "region": "AL",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "tenants": [
+        "AMD"
+      ],
+      "notes": "AMD programme site; first delivery 1H 2027. Per-site MW not disclosed.",
+      "sources": [
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "corz-hunt",
+      "companyTicker": "CORZ",
+      "name": "Hunt County",
+      "location": {
+        "lat": 33.14,
+        "lng": -96.11,
+        "city": "Greenville",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "announced",
+      "tenants": [
+        "AMD"
+      ],
+      "notes": "AMD programme site in ERCOT study process; initial delivery 1H 2028. Full 530 MW AMD programme due by end 2028.",
+      "sources": [
+        {
+          "label": "Core Scientific Q3 2026 presentation summary (TradingKey)",
+          "url": "https://www.tradingkey.com/news/presentation/262286306-",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "Core Scientific Q3 2026 call summary (BigGo Finance)",
+          "url": "https://finance.biggo.com/news/US_CORZ_2026-11-05",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "wulf-justified",
+      "companyTicker": "WULF",
+      "name": "Justified Data Campus",
+      "location": {
+        "lat": 37.9,
+        "lng": -86.75,
+        "city": "Hawesville",
+        "region": "KY",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 401,
+        "finalTargetMW": 401
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "tenants": [
+        "Anthropic"
+      ],
+      "notes": "~401 MW critical IT under a 20-year, ~$19B Anthropic lease, with a Google credit backstop for financing. Fluor building three halls on a former aluminium smelter site; phased completion late 2027 to Q2 2028.",
+      "sources": [
+        {
+          "label": "TeraWulf Q3 2026 results",
+          "url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "Cleanview: Justified Data Campus (Hancock County)",
+          "url": "https://www.cleanview.co/data-centers/kentucky/terawulf-justified-data-campus-project-raylan-547",
+          "date": "2026-11-30"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wulf-muskie",
+      "companyTicker": "WULF",
+      "name": "Muskie Data Campus",
+      "location": {
+        "lat": 38.42,
+        "lng": -82.72,
+        "city": "Ashland (EastPark)",
+        "region": "KY",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 1000
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "notes": "Contracted power raised from 500 MW to 1 GW (total power, subject to Kentucky PSC approval); second 500 MW phase brought forward to 2029. No tenant announced.",
+      "sources": [
+        {
+          "label": "TeraWulf Q3 2026 results",
+          "url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "Cleanview: Muskie Data Campus (EastPark)",
+          "url": "https://www.cleanview.co/data-centers/kentucky/terawulf-muskie-data-campus-746",
+          "date": "2026-11-30"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "iren-sweetwater2",
+      "companyTicker": "IREN",
+      "name": "Sweetwater 2",
+      "location": {
+        "lat": 32.5,
+        "lng": -100.3,
+        "city": "Sweetwater (approx.)",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 600
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "notes": "Early-stage development; the second part of the 2 GW Sweetwater hub. Pin location is approximate.",
+      "sources": [
+        {
+          "label": "IREN Q1 FY27 results",
+          "url": "https://www.stocktitan.net/news/IREN/iren-reports-q1-fy27-lc81x681t2tu.html",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "iren-mackenzie",
+      "companyTicker": "IREN",
+      "name": "Mackenzie",
+      "location": {
+        "lat": 55.34,
+        "lng": -123.09,
+        "city": "Mackenzie",
+        "region": "BC",
+        "country": "Canada"
+      },
+      "capacity": {
+        "currentMW": 80,
+        "plannedMW": 20,
+        "finalTargetMW": 100
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "hydro",
+      "status": "under_construction",
+      "notes": "Air-cooled AI retrofits continuing and new liquid-cooled halls started at the 100 MW site. Current MW is the earlier reported site size.",
+      "sources": [
+        {
+          "label": "IREN Q1 FY27 results",
+          "url": "https://www.stocktitan.net/news/IREN/iren-reports-q1-fy27-lc81x681t2tu.html",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "iren-badajoz",
+      "companyTicker": "IREN",
+      "name": "Badajoz",
+      "location": {
+        "lat": 38.88,
+        "lng": -6.97,
+        "city": "Badajoz",
+        "region": "Extremadura",
+        "country": "Spain"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 300
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "notes": "Civil works licence secured for a 300 MW development. IREN's first European site.",
+      "sources": [
+        {
+          "label": "IREN Q1 FY27 results",
+          "url": "https://www.stocktitan.net/news/IREN/iren-reports-q1-fy27-lc81x681t2tu.html",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "apld-ellendale-hosting",
+      "companyTicker": "APLD",
+      "name": "Ellendale (bitcoin hosting)",
+      "location": {
+        "lat": 46.02,
+        "lng": -98.5,
+        "city": "Ellendale",
+        "region": "ND",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 180
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "wind",
+      "status": "operational",
+      "tenants": [
+        "MARA (hosting)"
+      ],
+      "notes": "Original bitcoin hosting facility next to the Polaris Forge 1 AI campus.",
+      "sources": [
+        {
+          "label": "Applied Digital investor presentation (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm",
+          "date": "2026-11-23"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "apld-pf2",
+      "companyTicker": "APLD",
+      "name": "Polaris Forge 2",
+      "location": {
+        "lat": 46.98,
+        "lng": -96.88,
+        "city": "Harwood",
+        "region": "ND",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 200,
+        "finalTargetMW": 300
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "tenants": [
+        "Investment-grade hyperscaler (unnamed)"
+      ],
+      "notes": "200 MW leased to an unnamed investment-grade hyperscaler, delivery 2H 2026 to 1H 2027. A further 100 MW is in negotiation.",
+      "sources": [
+        {
+          "label": "Applied Digital investor presentation (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm",
+          "date": "2026-11-23"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "apld-pf3",
+      "companyTicker": "APLD",
+      "name": "Polaris Forge 3",
+      "location": {
+        "lat": 47.12,
+        "lng": -101.3,
+        "city": "Center",
+        "region": "ND",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 300
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "tenants": [
+        "Investment-grade hyperscaler (unnamed)"
+      ],
+      "notes": "300 MW leased to a high investment-grade hyperscaler; delivery mid-2027 to 2028 (the deck gives two different windows).",
+      "sources": [
+        {
+          "label": "Applied Digital investor presentation (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm",
+          "date": "2026-11-23"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "apld-df1",
+      "companyTicker": "APLD",
+      "name": "Delta Forge 1",
+      "location": {
+        "lat": 31.39,
+        "lng": -92.67,
+        "city": "Boyce",
+        "region": "LA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 300
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "tenants": [
+        "Investment-grade hyperscaler (unnamed)"
+      ],
+      "notes": "$3.6B, 300-acre AI campus in Rapides Parish leased to a high investment-grade hyperscaler. First operations mid-2027.",
+      "sources": [
+        {
+          "label": "Applied Digital investor presentation (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm",
+          "date": "2026-11-23"
+        },
+        {
+          "label": "Louisiana Economic Development: Delta Forge 1",
+          "url": "https://www.opportunitylouisiana.gov/news/central-louisiana-secures-3-6-billion-applied-digital-ai-factory-campus",
+          "date": "2026-06-04"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "apld-df2",
+      "companyTicker": "APLD",
+      "name": "Delta Forge 2",
+      "location": {
+        "lat": 32.8,
+        "lng": -86.8,
+        "city": "Alabama (site not disclosed)",
+        "region": "AL",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 210
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "tenants": [
+        "Investment-grade hyperscaler (unnamed)"
+      ],
+      "notes": "210 MW, 15-year lease signed June 2026; delivery 1H 2028. Exact location not disclosed, so the pin is placed in central Alabama.",
+      "sources": [
+        {
+          "label": "Applied Digital investor presentation (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm",
+          "date": "2026-11-23"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "hut-river-bend",
+      "companyTicker": "HUT",
+      "name": "River Bend",
+      "location": {
+        "lat": 30.76,
+        "lng": -91.33,
+        "city": "West Feliciana Parish",
+        "region": "LA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 245,
+        "finalTargetMW": 1245
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "tenants": [
+        "Fluidstack",
+        "Anthropic"
+      ],
+      "notes": "245 MW (IT) on a 15-year lease to Fluidstack, with Anthropic as end user and Google backstopping payments. First halls Q2 2027. Fluidstack has first refusal on up to 1 GW more. Funded by $3.25B of project bonds.",
+      "sources": [
+        {
+          "label": "Hut 8 Q3 2026 earnings presentation",
+          "url": "https://cdn.sanity.io/files/2iccs2ie/production/6091c1beccc2cff7efe4d922ae49fc54854dff4e.pdf",
+          "date": "2026-11-04"
+        },
+        {
+          "label": "Hut 8 Q3 2026 earnings call transcript",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/hut-8-hut-q3-2026-earnings-call-transcript/",
+          "date": "2026-11-04"
+        },
+        {
+          "label": "Hut 8: River Bend campus",
+          "url": "https://www.hut8.com/data-centers/river-bend",
+          "date": "2026-11-30"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "hut-beacon-point",
+      "companyTicker": "HUT",
+      "name": "Beacon Point",
+      "location": {
+        "lat": 27.85,
+        "lng": -97.6,
+        "city": "near Corpus Christi",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 704
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "tenants": [
+        "Investment-grade tenant (unnamed)"
+      ],
+      "notes": "Two 352 MW leases (704 MW IT) with an unnamed investment-grade tenant. Phase 1 Q3 2027, Phase 2 Q2 2028. Originally meant for American Bitcoin's miners. Nueces County.",
+      "sources": [
+        {
+          "label": "Hut 8 Q3 2026 earnings presentation",
+          "url": "https://cdn.sanity.io/files/2iccs2ie/production/6091c1beccc2cff7efe4d922ae49fc54854dff4e.pdf",
+          "date": "2026-11-04"
+        },
+        {
+          "label": "DCD: Hut 8 352MW Texas lease",
+          "url": "https://www.datacenterdynamics.com/en/news/hut-8-signs-352mw-lease-with-unnamed-hyperscaler-in-texas/",
+          "date": "2026-11-30"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "btdr-jigmeling",
+      "companyTicker": "BTDR",
+      "name": "Jigmeling",
+      "location": {
+        "lat": 26.88,
+        "lng": 90.42,
+        "city": "Jigmeling",
+        "region": "Sarpang",
+        "country": "Bhutan"
+      },
+      "capacity": {
+        "currentMW": 500
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "hydro",
+      "status": "operational",
+      "notes": "Bitdeer's second Bhutan hydro mining site.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "btdr-massillon",
+      "companyTicker": "BTDR",
+      "name": "Massillon",
+      "location": {
+        "lat": 40.8,
+        "lng": -81.52,
+        "city": "Massillon",
+        "region": "OH",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 221
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "grid",
+      "status": "operational",
+      "notes": "All 221 MW now online, mining.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "btdr-molde",
+      "companyTicker": "BTDR",
+      "name": "Molde",
+      "location": {
+        "lat": 62.74,
+        "lng": 7.16,
+        "city": "Molde",
+        "region": "Møre og Romsdal",
+        "country": "Norway"
+      },
+      "capacity": {
+        "currentMW": 84
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "hydro",
+      "status": "operational",
+      "notes": "Mining today; early assessment of converting to AI cloud.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "btdr-ethiopia",
+      "companyTicker": "BTDR",
+      "name": "Oromia",
+      "location": {
+        "lat": 8.54,
+        "lng": 39.27,
+        "city": "Oromia Region (approx.)",
+        "region": "Oromia",
+        "country": "Ethiopia"
+      },
+      "capacity": {
+        "currentMW": 50
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "hydro",
+      "status": "operational",
+      "notes": "Mining site. Pin location is approximate.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "btdr-clarington",
+      "companyTicker": "BTDR",
+      "name": "Clarington",
+      "location": {
+        "lat": 39.77,
+        "lng": -80.87,
+        "city": "Clarington",
+        "region": "OH",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 570
+      },
+      "workload": {
+        "btcMiningPct": 50,
+        "aiHpcPct": 50
+      },
+      "powerSource": "grid",
+      "status": "announced",
+      "notes": "570 MW under contract with the local utility; timing 'to be updated' and a neighbour's lawsuit may delay it. Use not yet fixed.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "btdr-weathersfield",
+      "companyTicker": "BTDR",
+      "name": "Weathersfield",
+      "location": {
+        "lat": 41.22,
+        "lng": -80.77,
+        "city": "Weathersfield (Niles)",
+        "region": "OH",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 300
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "announced",
+      "notes": "300 MW for colocation or AI cloud, targeted Q4 2028.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "btdr-fox-creek",
+      "companyTicker": "BTDR",
+      "name": "Fox Creek",
+      "location": {
+        "lat": 54.4,
+        "lng": -116.81,
+        "city": "Fox Creek",
+        "region": "AB",
+        "country": "Canada"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 101
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "gas",
+      "powerSourceDetail": "On-site gas power plant (groundbreaking June 2026)",
+      "status": "under_construction",
+      "notes": "101 MW, targeted Q4 2027; designs for both mining and AI under way.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "btdr-cyberjaya",
+      "companyTicker": "BTDR",
+      "name": "Cyberjaya AI Cloud",
+      "location": {
+        "lat": 2.92,
+        "lng": 101.65,
+        "city": "Cyberjaya",
+        "region": "Selangor",
+        "country": "Malaysia"
+      },
+      "capacity": {
+        "currentMW": 2.5,
+        "plannedMW": 69.5,
+        "finalTargetMW": 72
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "notes": "2.5 MW of GB200/GB300 AI cloud live; 9.5 MW (fully contracted) due Q1 2027 and 60 MW (Vera Rubin) Q1 2028.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "btdr-johor",
+      "companyTicker": "BTDR",
+      "name": "Johor AI Cloud",
+      "location": {
+        "lat": 1.49,
+        "lng": 103.74,
+        "city": "Johor Bahru",
+        "region": "Johor",
+        "country": "Malaysia"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 86.8
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "notes": "21.7 MW (over 70% contracted) due Q2 2027 and 65.1 MW on a 10-year agreement due Q3 2027. A further 67 MW Malaysian site (signed) is not mapped.",
+      "sources": [
+        {
+          "label": "Bitdeer Q3 2026 results (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001899123/000121390026117797/ea031140301ex99-1.htm",
+          "date": "2026-11-10"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hive-toronto",
+      "companyTicker": "HIVE",
+      "name": "Greater Toronto AI Gigafactory",
+      "location": {
+        "lat": 43.65,
+        "lng": -79.38,
+        "city": "Greater Toronto Area",
+        "region": "ON",
+        "country": "Canada"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 320
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "announced",
+      "notes": "Planned 320 MW Tier III AI site; exact location not disclosed, so the pin is central Toronto.",
+      "sources": [
+        {
+          "label": "HIVE Q2 FY2027 results",
+          "url": "https://www.hivedigitaltechnologies.com/news/hive-reports-q2-revenue-of-849-million-with-ai-gpu-revenue-expanding-70-as-dual-engine-model-drives-resilience-with-139-million-in-cash-on-the-balance-sheet/",
+          "date": "2026-11-09"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "mara-long-ridge",
+      "companyTicker": "MARA",
+      "name": "Long Ridge",
+      "location": {
+        "lat": 39.66,
+        "lng": -80.87,
+        "city": "Hannibal",
+        "region": "OH",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 505
+      },
+      "workload": {
+        "btcMiningPct": 50,
+        "aiHpcPct": 50
+      },
+      "powerSource": "gas",
+      "powerSourceDetail": "485 MW gas power plant (505 MW nameplate from 1H 2027)",
+      "status": "announced",
+      "notes": "Acquisition of the Long Ridge power plant and 1,600+ acres approved by FERC; closing expected within weeks. Bitcoin mining already runs on site; planned as a future data-centre campus. Location is the plant's known site in Hannibal.",
+      "sources": [
+        {
+          "label": "MARA Q3 2026 shareholder letter (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1507605/000150760526000026/q326shareholderletter.htm",
+          "date": "2026-11-09"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mara-matagorda",
+      "companyTicker": "MARA",
+      "name": "Matagorda County",
+      "location": {
+        "lat": 28.8,
+        "lng": -96,
+        "city": "Matagorda County (approx.)",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 2000
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "announced",
+      "notes": "Rights to up to 2 GW, in ERCOT's Batch Zero study. No tenant yet. Pin is approximate.",
+      "sources": [
+        {
+          "label": "MARA Q3 2026 shareholder letter (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1507605/000150760526000026/q326shareholderletter.htm",
+          "date": "2026-11-09"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "cifr-colchis",
+      "companyTicker": "CIFR",
+      "name": "Colchis",
+      "location": {
+        "lat": 31.53,
+        "lng": -100.35,
+        "city": "San Angelo",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 1000
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "announced",
+      "notes": "1 GW site in Tom Green County with conditional ERCOT base-load approval. Cipher owns 76%. No tenant yet.",
+      "sources": [
+        {
+          "label": "Cipher Digital Q3 2026 update (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001819989/000181998926000047/exh991-q326_earningsxprxvf.htm",
+          "date": "2026-11-02"
+        },
+        {
+          "label": "Baxtel: Cipher Colchis",
+          "url": "https://baxtel.com/data-center/cipher-digital-colchis-west-texas",
+          "date": "2026-11-30"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "cifr-stingray",
+      "companyTicker": "CIFR",
+      "name": "Stingray",
+      "location": {
+        "lat": 32.32,
+        "lng": -102.62,
+        "city": "Andrews",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "notes": "Shell construction due to finish Q4 2026. A data-centre tracker lists AWS as tenant; not confirmed in Cipher's results. MW not stated.",
+      "sources": [
+        {
+          "label": "Cipher Digital Q3 2026 update (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001819989/000181998926000047/exh991-q326_earningsxprxvf.htm",
+          "date": "2026-11-02"
+        },
+        {
+          "label": "Cleanview: Cipher Stingray",
+          "url": "https://cleanview.co/data-centers/texas/aws-cipher-stingray-360",
+          "date": "2026-11-30"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "clsk-sealy",
+      "companyTicker": "CLSK",
+      "name": "Sealy",
+      "location": {
+        "lat": 29.78,
+        "lng": -96.16,
+        "city": "Sealy",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 285
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "notes": "285 MW (total power) on 271 acres in Austin County; energisation mid-2027. Tenant exclusivity has expired, so no tenant.",
+      "sources": [
+        {
+          "label": "CleanSpark Q4 FY2026 earnings call",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/cleanspark-clsk-q4-2026-earnings-call-transcript/",
+          "date": "2026-11-24"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "clsk-brazoria",
+      "companyTicker": "CLSK",
+      "name": "Brazoria",
+      "location": {
+        "lat": 29.05,
+        "lng": -95.57,
+        "city": "Brazoria County",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 300,
+        "finalTargetMW": 600
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "notes": "Bought Jan 2026. First 300 MW substation by end 2027, second 300 MW mid-2028. No tenant.",
+      "sources": [
+        {
+          "label": "CleanSpark Q4 FY2026 earnings call",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/cleanspark-clsk-q4-2026-earnings-call-transcript/",
+          "date": "2026-11-24"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "clsk-washington",
+      "companyTicker": "CLSK",
+      "name": "Washington",
+      "location": {
+        "lat": 33.74,
+        "lng": -82.74,
+        "city": "Washington",
+        "region": "GA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 86,
+        "finalTargetMW": 500
+      },
+      "workload": {
+        "btcMiningPct": 100,
+        "aiHpcPct": 0
+      },
+      "powerSource": "grid",
+      "status": "operational",
+      "notes": "86 MW energised; a preliminary study suggests up to 500 MW. Being evaluated for AI.",
+      "sources": [
+        {
+          "label": "CleanSpark Q4 FY2026 earnings call",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/cleanspark-clsk-q4-2026-earnings-call-transcript/",
+          "date": "2026-11-24"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "glxy-helios",
+      "companyTicker": "GLXY",
+      "name": "Helios",
+      "location": {
+        "lat": 33.47,
+        "lng": -100.86,
+        "city": "Dickens County",
+        "region": "TX",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 133,
+        "plannedMW": 393,
+        "finalTargetMW": 526
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "under_construction",
+      "commissioned": "2026",
+      "tenants": [
+        "CoreWeave"
+      ],
+      "notes": "Former bitcoin mine. Phase I (133 MW IT) delivered to CoreWeave July 2026 under a 15-year lease; Phase II (260 MW) rent from Q2 2027, funded by $3.5B of notes. CoreWeave committed to 526 MW in total; another 830 MW approved at Helios II has no tenant yet.",
+      "sources": [
+        {
+          "label": "Galaxy Q3 2026 results (SEC 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001859392/000185939226000108/glxy-20260930xpressrelease.htm",
+          "date": "2026-11-04"
+        },
+        {
+          "label": "The Block: Galaxy delivers 133 MW to CoreWeave",
+          "url": "https://www.theblock.co/news/business/2026-07-07-galaxy-delivers-133-mw-of-critical-it-load-to-coreweave-as-helios-bitcoin-mine-turns-ai-hub-407396",
+          "date": "2026-07-07"
+        },
+        {
+          "label": "Blockspace: Helios delivery",
+          "url": "https://blockspace.media/insight/galaxy-delivers-helios-to-coreweave/",
+          "date": "2026-07-08"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "keel-moses-lake",
+      "companyTicker": "KEEL",
+      "name": "Moses Lake",
+      "location": {
+        "lat": 47.13,
+        "lng": -119.28,
+        "city": "Moses Lake",
+        "region": "WA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "hydro",
+      "status": "under_construction",
+      "notes": "Construction started; expected to be Keel's first AI site earning revenue, in 2027. Fully funded. No lease signed; MW not stated.",
+      "sources": [
+        {
+          "label": "Keel Infrastructure Q3 2026 results",
+          "url": "https://ir.keelinfra.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "keel-panther-creek",
+      "companyTicker": "KEEL",
+      "name": "Panther Creek",
+      "location": {
+        "lat": 40.86,
+        "lng": -75.86,
+        "city": "Nesquehoning",
+        "region": "PA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0,
+        "plannedMW": 500
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "notes": "Flagship site; load study points to up to 500 MW. Substation energisation expected 2027; environmental permits still pending. In lease talks.",
+      "sources": [
+        {
+          "label": "Keel Infrastructure Q3 2026 results",
+          "url": "https://ir.keelinfra.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "keel-sharon",
+      "companyTicker": "KEEL",
+      "name": "Sharon",
+      "location": {
+        "lat": 41.23,
+        "lng": -80.49,
+        "city": "Sharon",
+        "region": "PA",
+        "country": "USA"
+      },
+      "capacity": {
+        "currentMW": 0
+      },
+      "workload": {
+        "btcMiningPct": 0,
+        "aiHpcPct": 100
+      },
+      "powerSource": "grid",
+      "status": "planned",
+      "notes": "Substation energisation expected 2027; in lease talks. MW not stated.",
+      "sources": [
+        {
+          "label": "Keel Infrastructure Q3 2026 results",
+          "url": "https://ir.keelinfra.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results",
+          "date": "2026-11-05"
+        }
+      ],
+      "confidence": "low"
     }
   ]
 }
