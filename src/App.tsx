@@ -58,7 +58,7 @@ export default function App() {
         transition={{ duration: 0.6, delay: 0.1 }}
         className="pointer-events-none absolute inset-0 z-20"
       >
-        {/* Top stats ticker — center, full width capped */}
+        {/* Top stats ticker */}
         <div
           className="absolute top-4 left-1/2 -translate-x-1/2 w-[min(920px,calc(100%-2rem))] pointer-events-auto"
           data-hud
@@ -66,7 +66,7 @@ export default function App() {
           <StatsTicker dataset={dataset} />
         </div>
 
-        {/* Legend — top-right, compact, sits below ticker on narrow viewports */}
+        {/* Legend */}
         <div
           className="absolute top-4 right-4 pointer-events-auto hidden xl:block"
           data-hud
@@ -74,8 +74,7 @@ export default function App() {
           <Legend dataset={dataset} />
         </div>
 
-        {/* Country list — left side, filter + metrics (globe mode only,
-            hidden on narrow where it'd overlap the ticker/filters) */}
+        {/* Country list — globe mode only */}
         {displayMode === "globe" && (
           <div
             className="absolute left-4 top-[260px] pointer-events-auto hidden lg:block"
@@ -85,7 +84,7 @@ export default function App() {
           </div>
         )}
 
-        {/* Bottom bar: view mode toggle + company filter, stacked */}
+        {/* Bottom bar: view mode toggle + filters, stacked */}
         <div
           className="absolute bottom-4 left-4 right-4 flex flex-col gap-2 pointer-events-auto"
           data-hud

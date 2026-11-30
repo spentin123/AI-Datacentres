@@ -58,10 +58,18 @@ function setsEqual<T>(a: Set<T>, b: Set<T>): boolean {
   return true;
 }
 
+const MANAGED_KEYS = [
+  "country",
+  "site",
+  "view",
+  "display",
+  "tickers",
+  "statuses",
+] as const;
+
 function writeUrl(params: Record<string, string | undefined>) {
   const p = new URLSearchParams(window.location.search);
-  // Remove our managed keys, then set only the non-empty ones.
-  for (const k of ["country", "site", "view", "display", "tickers", "statuses"]) p.delete(k);
+  for (const k of MANAGED_KEYS) p.delete(k);
   for (const [k, v] of Object.entries(params)) {
     if (v && v.length > 0) p.set(k, v);
   }
@@ -73,7 +81,6 @@ function writeUrl(params: Record<string, string | undefined>) {
 export function useUrlStateSync() {
   const hydrated = useRef(false);
 
-  // Hydrate once on mount.
   useEffect(() => {
     if (hydrated.current) return;
     hydrated.current = true;
@@ -94,7 +101,6 @@ export function useUrlStateSync() {
     }
   }, []);
 
-  // Write on every relevant change.
   useEffect(() => {
     const unsub = useAppStore.subscribe((state) => {
       if (!hydrated.current) return;
